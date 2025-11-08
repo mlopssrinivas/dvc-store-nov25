@@ -1,0 +1,5 @@
+outs:
+- md5: 3738014fdccfd7737c0454d9e354e27f
+  size: 14445097
+  hash: md5
+  path: data.xml
